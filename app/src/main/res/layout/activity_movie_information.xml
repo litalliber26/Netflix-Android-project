@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:paddingTop="16dp"
+    android:id="@+id/mainLayout">
+
+    <!-- Netflix Logo -->
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:contentDescription="Netflix Logo"
+        android:src="@drawable/netflix_logo"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <!-- Light/Dark Mode Button -->
+    <Button
+        android:id="@+id/themeToggleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Light Mode"
+        android:textColor="@android:color/black"
+        android:backgroundTint="@android:color/white"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+
+    <ImageView
+        android:id="@+id/movieImage"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="150dp"
+        android:layout_marginEnd="2dp"
+        android:contentDescription="Movie Image Placeholder"
+        android:scaleType="centerCrop"
+        android:text="Movie Image Placeholder"
+        android:textColor="@color/white" />
+
+    <TextView
+        android:id="@+id/movieTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/movieImage"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="25dp"
+        android:text="Movie Title Placeholder"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/movieCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignBottom="@id/movieTitle"
+        android:layout_marginStart="-215dp"
+        android:layout_marginBottom="-47dp"
+        android:layout_toEndOf="@id/movieTitle"
+        android:padding="4dp"
+        android:text="Category Placeholder"
+        android:textColor="@color/white"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/playMovieButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/movieCategory"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:text="Click to play the movie"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/black" />
+
+
+    <TextView
+        android:id="@+id/recommendationsTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/movieTitle"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="69dp"
+        android:text="Recommended for You:"
+        android:textColor="@color/red"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/recommendationsTitle"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recommendationsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/noRecommendationsText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textColor="@color/red"
+            android:visibility="gone"/>
+
+
+    </LinearLayout>
+
+</RelativeLayout>

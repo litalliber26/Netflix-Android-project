@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/mainLayout"
+    android:background="#000000">
+
+
+    <!-- Netflix Logo -->
+    <ImageView
+        android:id="@+id/netflixLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:src="@drawable/netflix_logo"
+        android:contentDescription="Netflix Logo"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+
+    <!-- Light/Dark Mode Button -->
+    <Button
+        android:id="@+id/themeToggleButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Light Mode"
+        android:textColor="@color/button_text_color"
+        android:backgroundTint="@color/button_background_color"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+
+    <!-- Movie Title -->
+    <TextView
+        android:id="@+id/movieTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/netflixLogo"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:textColor="#FF0000"
+        android:textStyle="bold"
+        android:textSize="24sp" />
+
+    <!-- Movie Category -->
+    <TextView
+        android:id="@+id/movieCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/movieTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:padding="8dp"
+        android:textColor="#FF0000"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <!-- Video Player (ExoPlayer) -->
+    <FrameLayout
+        android:id="@+id/video_frame"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_below="@id/movieCategory"
+        android:layout_marginTop="16dp"
+        android:background="#1A1A1A">
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/player_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible" />
+
+    </FrameLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Ex4 - Android</string>
+    <string name="BaseUrl">http://10.0.2.2:3000/api/</string>
+    <string name="StorageDirectory"></string>
+    <string name="no_recommended_movies_text">No recommended movies for you right now.</string>
+</resources>
